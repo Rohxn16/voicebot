@@ -1,0 +1,12 @@
+[project]
+name = "voicebot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.136.3",
+    "gradio>=6.14.0",
+    "kokoro>=0.9.4",
+    "soundfile>=0.13.1",
+]
